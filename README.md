@@ -60,7 +60,15 @@ Source code in this repo is released under the **MIT License**.
 **DHTMLX React Scheduler** is a commercial library - use it under a valid [DHTMLX license](https://dhtmlx.com/docs/products/licenses.shtml) or evaluation agreement.
 
 ## Useful links
-- React Scheduler product page: https://dhtmlx.com/docs/products/dhtmlxScheduler-for-React/
-- Scheduler product page: https://dhtmlx.com/docs/products/dhtmlxScheduler/
-- Documentation: https://docs.dhtmlx.com/scheduler/
-- Support forum: https://forum.dhtmlx.com/
+
+[DHTMLX React Scheduler product page](https://dhtmlx.com/docs/products/dhtmlxScheduler-for-React/)
+
+[DHTMLX Scheduler product page](https://dhtmlx.com/docs/products/dhtmlxScheduler/)
+
+[Documentation](https://docs.dhtmlx.com/scheduler/)
+
+[React Scheduler Documentation](https://docs.dhtmlx.com/gantt/integrations/react/)
+
+[Blog](https://dhtmlx.com/blog/)
+
+[Forum](https://forum.dhtmlx.com/)
